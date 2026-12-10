@@ -1,7 +1,7 @@
 class Solution {
 public:
 
-bool isSafe(vector<vector<char>> &board,int row,int col,int digit){
+bool isSafe(vector<vector<char>> &board,int row,int col,char digit){
 //for horizontal
 int n=board.size();
 for(int j=0;j<n;j++){
@@ -58,7 +58,7 @@ bool sudokusolver(vector<vector<char>> &board,int row,int col){
     if(board[row][col]!='.'){
        return sudokusolver(board,nextrow,nextcol);
     }
-    for(int digit='1';digit<='9';digit++){
+    for(char digit='1';digit<='9';digit++){
        if(isSafe(board,row,col,digit)){
         board[row][col]=digit;
        
