@@ -2,7 +2,7 @@ class Solution {
 public:
     void subset(vector<int>& nums, vector<vector<int>>& ans, vector<int>& answer, int i) {
         if (i == nums.size()) {
-            ans.push_back(answer);        // save a copy at the base case
+            ans.push_back(answer);       
             return;
         }
         answer.push_back(nums[i]);        
