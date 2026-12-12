@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0136-single-number) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0231-power-of-two) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0052-n-queens-ii) |
+| [0078-subsets](https://github.com/lkbprakhar27-stack/Leetcode/tree/master/0078-subsets) |
 ## Algorithm X
 |  |
 | ------- |
